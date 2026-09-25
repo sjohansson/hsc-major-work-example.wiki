@@ -1,1 +1,1 @@
-Generated from [docs/ at 62a25ac](https://github.com/sjohansson/hsc-major-work-example/commit/62a25ac31dc657c4d5efc53528625f4c5a593990). Edit the repository, not the wiki. Every sync replaces the wiki.
+Generated from [docs/ at be29ce8](https://github.com/sjohansson/hsc-major-work-example/commit/be29ce82dc038d32daad7a2e772261a9a0f8a336). Edit the repository, not the wiki. Every sync replaces the wiki.

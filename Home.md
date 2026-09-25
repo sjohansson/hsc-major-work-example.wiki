@@ -86,14 +86,14 @@ The folio lives in a binder, and the dress leaves with a swing tag. Both are dra
 pages, so they carry the same masthead, rules, and house mark.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/binder-spine.png?v=62a25ac" alt="Binder spine insert, 436 x 59 mm, laid on its side" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/binder-spine.png?v=be29ce8" alt="Binder spine insert, 436 x 59 mm, laid on its side" width="820">
 </p>
 
 <p align="center"><sub>The binder spine insert, laid on its side. The four bands are the four folio sections.</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-front.png?v=62a25ac" alt="Swing tag, front" width="210">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-back.png?v=62a25ac" alt="Swing tag, back, with contents and care" width="210">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-front.png?v=be29ce8" alt="Swing tag, front" width="210">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-back.png?v=be29ce8" alt="Swing tag, back, with contents and care" width="210">
 </p>
 
 <p align="center"><sub>The swing tag, 70 x 120 mm, front and back.</sub></p>
@@ -117,7 +117,7 @@ pages, so they carry the same masthead, rules, and house mark.
 - [Syncing the folio to Canva](canva-sync)
 - [Design rationale](design-rationale)
 - [Folio marking notes](folio-marking-notes)
-- [Claude NESA grading review](nesa-grading-review-claude)
+- [NESA grading reviews by different AI agents](nesa-grading-review)
 - [NESA marking facts, Major Textiles Project](nesa-marking-facts)
 - [Print specifications](print-specifications)
 - [Production items](production-items)
