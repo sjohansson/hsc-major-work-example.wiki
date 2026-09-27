@@ -103,14 +103,14 @@ pages, so they carry the same masthead, rules, and house mark.
 Adjust the spine size and graphics to fit the binder actually used.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/binder-spine.png?v=e1a6b8a" alt="Binder spine insert, 436 x 59 mm, laid on its side" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/binder-spine.png?v=4e54c26" alt="Binder spine insert, 436 x 59 mm, laid on its side" width="820">
 </p>
 
 <p align="center"><sub>The binder spine insert, laid on its side. The four bands are the four folio sections.</sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-front.png?v=e1a6b8a" alt="Swing tag, front" width="210">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-back.png?v=e1a6b8a" alt="Swing tag, back, with contents and care" width="210">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-front.png?v=4e54c26" alt="Swing tag, front" width="210">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-back.png?v=4e54c26" alt="Swing tag, back, with contents and care" width="210">
 </p>
 
 <p align="center"><sub>The swing tag, 70 x 120 mm, front and back.</sub></p>

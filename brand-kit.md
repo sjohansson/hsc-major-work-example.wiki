@@ -37,7 +37,7 @@ The full official name is used verbatim in the dateline on all twelve pages. The
 is never paraphrased, and never only in the footer.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/masthead-areas.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/masthead-areas.png?v=4e54c26"
     alt="The four mastheads, one per section, in Slate, Bone, Ash and Wine"
     width="680">
 </p>
@@ -53,7 +53,7 @@ colours sampled from the garment, which arrive as props: `slate` `#4A4E69` (the 
 running foot's stitch row and the stitch rows the mark sits between, and nothing else.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/brand-colours.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/brand-colours.png?v=4e54c26"
     alt="Swatches for Ink, Paper, Cream, Slate, Wine and School purple"
     width="680">
 </p>
@@ -74,19 +74,19 @@ Each folio chapter (area) carries its own colourway of five tokens:
 | IV Wine | `#D8C1C6` | `#A26B78` | `#8A5C67` | `#F4EDEF` | `#744F58` | 6.80 : 1 |
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/colourway-slate.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/colourway-slate.png?v=4e54c26"
     alt="Area I colourway, Slate: field, border, accent, tint and emph"
     width="400">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/colourway-bone.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/colourway-bone.png?v=4e54c26"
     alt="Area II colourway, Bone: field, border, accent, tint and emph"
     width="400">
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/colourway-ash.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/colourway-ash.png?v=4e54c26"
     alt="Area III colourway, Ash: field, border, accent, tint and emph"
     width="400">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/colourway-wine.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/colourway-wine.png?v=4e54c26"
     alt="Area IV colourway, Wine: field, border, accent, tint and emph"
     width="400">
 </p>
@@ -104,7 +104,7 @@ and only ever over field or tint. Border may sit behind table header text. `emph
 colour type, and its one use is the last clause of the closing statement on page 12.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/emph-line.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/emph-line.png?v=4e54c26"
     alt="The closing statement on page 12, its last clause set in Wine emph"
     width="660">
 </p>
@@ -126,7 +126,7 @@ statement 16 pt at 1.4. The kit has no style below 12 pt. The swing tag reverse 
 at 1 : 1 and is the only place smaller type appears.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/type-display.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/type-display.png?v=4e54c26"
     alt="Fraunces Black: the wordmark, a section title and three plate-number roundels"
     width="680">
 </p>
@@ -136,7 +136,7 @@ at 1 : 1 and is the only place smaller type appears.
 </sub></p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/type-text.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/type-text.png?v=4e54c26"
     alt="PT Serif: the standfirst, a body paragraph and the masthead dateline"
     width="680">
 </p>
@@ -153,7 +153,7 @@ file: `--mark-h` is the height of the drawn flower and the box is scaled to deli
 `deck.css`).
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/house-mark-uses.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/house-mark-uses.png?v=4e54c26"
     alt="The house mark in the ornamented rule and in the running foot"
     width="680">
 </p>
@@ -170,7 +170,7 @@ starts at the same height on every page and a two-line name grows downward. Line
 wrapped: only "Investigation, Experimentation / and Evaluation" breaks.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/masthead-detail.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/masthead-detail.png?v=4e54c26"
     alt="Masthead detail at full size: the end of the wordmark, the 60 degree seam, the dateline and the hem"
     width="680">
 </p>
@@ -213,7 +213,7 @@ inside it, and four 1.6 mm corner dots in the area accent. Drawings on pages 6 t
 with no dots.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/plates.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/plates.png?v=4e54c26"
     alt="A source plate with slate dots, a sketch plate with bone dots, and a production drawing in a single box"
     width="680">
 </p>
@@ -223,7 +223,7 @@ with no dots.
 The stub rule is 60 mm by 1.1 mm in the area border colour, under the opening display line on pages 5 and 12.
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/rule-stub.png?v=e1a6b8a"
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/rule-stub.png?v=4e54c26"
     alt="The stub rule in the Wine border colour under an opening display line"
     width="680">
 </p>
