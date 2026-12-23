@@ -18,7 +18,7 @@ of work.
 ## Binder spine insert
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/binder-spine.png?v=2a6e338" alt="Binder spine insert, 436 x 59 mm, laid on its side" width="820">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/binder-spine.png?v=f5e59c9" alt="Binder spine insert, 436 x 59 mm, laid on its side" width="820">
 </p>
 
 <p align="center"><sub>The spine insert at the trim, laid on its side. The head is on the left.</sub></p>
@@ -32,8 +32,8 @@ is set from the head.
 ## Swing tag
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-front.png?v=2a6e338" alt="Swing tag, front" width="210">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-back.png?v=2a6e338" alt="Swing tag, back, with the specification and care" width="210">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-front.png?v=f5e59c9" alt="Swing tag, front" width="210">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/swing-tag-back.png?v=f5e59c9" alt="Swing tag, back, with the specification and care" width="210">
 </p>
 
 <p align="center"><sub>The swing tag, 70 x 120 mm, front and back.</sub></p>
@@ -46,9 +46,9 @@ the same five symbols; change a symbol on one and change it on the other.
 ## Product labels
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/label-dress.png?v=2a6e338" alt="Dress label, size 10" width="270">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/label-overskirt.png?v=2a6e338" alt="Overskirt label, waist 68 cm" width="270">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/label-collar.png?v=2a6e338" alt="Collar label, neck 38 cm" width="270">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/label-dress.png?v=f5e59c9" alt="Dress label, size 10" width="270">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/label-overskirt.png?v=f5e59c9" alt="Overskirt label, waist 68 cm" width="270">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/label-collar.png?v=f5e59c9" alt="Collar label, neck 38 cm" width="270">
 </p>
 
 <p align="center"><sub>The dress, overskirt and collar labels from the reading proof, each a 71 x 48 mm patch with its blank allowance on the left.</sub></p>
@@ -69,7 +69,7 @@ on one and change it on the other. Dress size is 10, overskirt waist is 68 cm, a
 ## Mount scaffold
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/mount-scaffold.png?v=2a6e338" alt="Mount scaffold sheet 1, Materials, with twelve offcut slots and the 100 mm bar" width="420">
+  <img src="https://raw.githubusercontent.com/wiki/sjohansson/hsc-major-work-example/images/mount-scaffold.png?v=f5e59c9" alt="Mount scaffold sheet 1, Materials, with twelve offcut slots and the 100 mm bar" width="420">
 </p>
 
 <p align="center"><sub>Sheet 1 of 3, Materials: twelve 38 x 22 mm slots and the calibration bar.</sub></p>
